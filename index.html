@@ -275,7 +275,7 @@ function renderNotice(){
   if(any)n.textContent='Only you see this note: the schedule and journal still hold example entries. Open Edit page to replace them before you share the link.';
 }
 
-var NAV={href:'https://claude.ai/artifact/QBPG8nkbJups97MUkYhpwj',dir:'next',label:"See my sister's page"};
+var NAV={href:'https://claude.ai/artifact/QBPG8nkbJups97MUkYhpwj',dir:'next',label:"See my sister's page"};if(typeof claude==='undefined'){NAV.href='anna.html';}
 function navHtml(){
   if(!NAV.href)return '';
   var p=NAV.dir==='prev'?'M15 6l-6 6 6 6':'M9 6l6 6-6 6';
